@@ -206,6 +206,7 @@ export class AngularEditorComponent
    * Executed from the contenteditable section while the input property changes
    * @param element html element from contenteditable
    */
+  onContentChange(element: HTMLElement | EventTarget): void;
   onContentChange(element: HTMLElement): void {
     let html = '';
     if (this.modeVisual) {

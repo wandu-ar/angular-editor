@@ -16,7 +16,6 @@
         "optionalChainNotNullable": "suppress"
       }
     },
-    "fullTemplateTypeCheck": true,
     "strictInjectionParameters": true,
     "enableResourceInlining": true
   },

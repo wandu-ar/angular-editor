@@ -1,8 +1,8 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
-    "baseUrl": "./",
     "outDir": "./dist/out-tsc",
+    "strict": false,
     "esModuleInterop": true,
     "sourceMap": true,
     "declaration": false,
@@ -13,8 +13,9 @@
     "target": "ES2022",
     "typeRoots": ["node_modules/@types"],
     "paths": {
-      "angular-editor": ["dist/angular-editor"],
-      "angular-editor/*": ["dist/angular-editor/*"]
+      "angular-editor": ["./dist/angular-editor"],
+      "angular-editor/*": ["./dist/angular-editor/*"],
+      "projects/*": ["./projects/*"]
     },
     "useDefineForClassFields": false
   }
