@@ -17,6 +17,7 @@ import {
   SecurityContext,
   ViewChild,
   DOCUMENT,
+  ChangeDetectionStrategy,
 } from '@angular/core';
 import { ControlValueAccessor, NG_VALUE_ACCESSOR } from '@angular/forms';
 import { AngularEditorConfig, angularEditorConfig } from './config';
@@ -39,6 +40,7 @@ import xss, { IFilterXSSOptions } from 'xss';
     },
     AngularEditorService,
   ],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class AngularEditorComponent
@@ -204,6 +206,7 @@ export class AngularEditorComponent
    * Executed from the contenteditable section while the input property changes
    * @param element html element from contenteditable
    */
+  onContentChange(element: HTMLElement | EventTarget): void;
   onContentChange(element: HTMLElement): void {
     let html = '';
     if (this.modeVisual) {
