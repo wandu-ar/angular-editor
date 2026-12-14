@@ -16,7 +16,7 @@ import {
   Renderer2,
   SecurityContext,
   ViewChild,
-  DOCUMENT
+  DOCUMENT,
 } from '@angular/core';
 import { ControlValueAccessor, NG_VALUE_ACCESSOR } from '@angular/forms';
 import { AngularEditorConfig, angularEditorConfig } from './config';

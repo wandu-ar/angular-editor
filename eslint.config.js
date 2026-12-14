@@ -32,6 +32,8 @@ module.exports = tseslint.config(
           style: 'kebab-case',
         },
       ],
+      // Regla nueva del recomendado de angular-eslint 20: migrar a inject() queda fuera de la ola 20.
+      '@angular-eslint/prefer-inject': 'off',
     },
   },
   {
