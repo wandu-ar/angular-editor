@@ -16,12 +16,13 @@ import {
   Renderer2,
   SecurityContext,
   ViewChild,
+  DOCUMENT
 } from '@angular/core';
 import { ControlValueAccessor, NG_VALUE_ACCESSOR } from '@angular/forms';
 import { AngularEditorConfig, angularEditorConfig } from './config';
 import { AngularEditorToolbarComponent } from './angular-editor-toolbar.component';
 import { AngularEditorService } from './angular-editor.service';
-import { DOCUMENT } from '@angular/common';
+
 import { DomSanitizer } from '@angular/platform-browser';
 import { isDefined } from './utils';
 import xss, { IFilterXSSOptions } from 'xss';
