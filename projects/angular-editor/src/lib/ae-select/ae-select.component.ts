@@ -10,7 +10,8 @@ import {
   Output,
   Renderer2,
   ViewChild,
-  ViewEncapsulation
+  ViewEncapsulation,
+  ChangeDetectionStrategy,
 } from '@angular/core';
 import {ControlValueAccessor, NG_VALUE_ACCESSOR} from '@angular/forms';
 import {isDefined} from '../utils';
@@ -32,6 +33,7 @@ export interface SelectOption {
             multi: true,
         }
     ],
+  changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class AeSelectComponent implements OnInit, ControlValueAccessor {

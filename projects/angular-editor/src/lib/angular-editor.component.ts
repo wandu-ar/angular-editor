@@ -17,6 +17,7 @@ import {
   SecurityContext,
   ViewChild,
   DOCUMENT,
+  ChangeDetectionStrategy,
 } from '@angular/core';
 import { ControlValueAccessor, NG_VALUE_ACCESSOR } from '@angular/forms';
 import { AngularEditorConfig, angularEditorConfig } from './config';
@@ -39,6 +40,7 @@ import xss, { IFilterXSSOptions } from 'xss';
     },
     AngularEditorService,
   ],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class AngularEditorComponent

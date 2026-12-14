@@ -3,7 +3,7 @@ import { async, ComponentFixture, TestBed, waitForAsync } from '@angular/core/te
 import {AngularEditorComponent} from './angular-editor.component';
 import {AngularEditorToolbarComponent} from './angular-editor-toolbar.component';
 import {FormsModule} from '@angular/forms';
-import { provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
+import { provideHttpClient, withInterceptorsFromDi, withXhr } from '@angular/common/http';
 import {AeSelectComponent} from './ae-select/ae-select.component';
 import {AngularEditorModule} from './angular-editor.module';
 
@@ -15,7 +15,7 @@ describe('AngularEditorComponent', () => {
     TestBed.configureTestingModule({
     declarations: [AngularEditorComponent, AngularEditorToolbarComponent, AeSelectComponent],
     imports: [FormsModule],
-    providers: [provideHttpClient(withInterceptorsFromDi())]
+    providers: [provideHttpClient(withXhr(), withInterceptorsFromDi())]
 })
       .compileComponents();
   }));

@@ -1,4 +1,4 @@
-import {Component, ElementRef, EventEmitter, Inject, Input, Output, Renderer2, ViewChild, DOCUMENT} from '@angular/core';
+import {ChangeDetectionStrategy, Component, ElementRef, EventEmitter, Inject, Input, Output, Renderer2, ViewChild, DOCUMENT} from '@angular/core';
 import {AngularEditorService, UploadResponse} from './angular-editor.service';
 import { HttpResponse, HttpEvent } from '@angular/common/http';
 
@@ -10,6 +10,7 @@ import { Observable } from 'rxjs';
     selector: 'angular-editor-toolbar',
     templateUrl: './angular-editor-toolbar.component.html',
     styleUrls: ['./angular-editor-toolbar.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 
