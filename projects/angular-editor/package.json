@@ -1,14 +1,14 @@
 {
   "name": "angular-editor",
-  "version": "19.0.6",
+  "version": "20.0.0",
   "dependencies": {
     "tslib": "^2.0.0"
   },
   "peerDependencies": {
-    "@angular/common": ">=19 <20",
-    "@angular/core": ">=19 <20",
-    "@angular/forms": ">=19 <20",
-    "@angular/platform-browser": ">=19 <20",
+    "@angular/common": ">=20 <21",
+    "@angular/core": ">=20 <21",
+    "@angular/forms": ">=20 <21",
+    "@angular/platform-browser": ">=20 <21",
     "rxjs": "^6.5.3 || ^7.4.0",
     "xss": "^1.0.15"
   }

@@ -1,6 +1,6 @@
 {
   "name": "angular-editor",
-  "version": "19.0.6",
+  "version": "20.0.0",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
