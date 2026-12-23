@@ -1,34 +1,15 @@
 {
-  "name": "@kolkov/angular-editor",
-  "version": "1.2.3",
-  "description": "A simple native WYSIWYG editor for Angular 6+, 7+, 8+. Rich Text editor component for Angular.",
-  "author": "Andrey Kolkov <a.kolkov@gmail.com>",
-  "repository": "https://github.com/kolkov/angular-editor",
-  "license": "MIT",
-  "private": false,
-  "bugs": {
-    "url": "https://github.com/kolkov/angular-editor/issues"
+  "name": "angular-editor",
+  "version": "20.0.0",
+  "dependencies": {
+    "tslib": "^2.0.0"
   },
   "peerDependencies": {
-    "@angular/common": ">=8.0.0 <11",
-    "@angular/core": ">=8.0.0 <11",
-    "@angular/forms": ">=8.0.0 <11",
-    "@angular/platform-browser": ">=8.0.0 <11",
-    "rxjs": "^6.x.x"
-  },
-  "dependencies": {
-    "tslib": "^2.0.0",
-    "sanitize-html": "^2.4.0"
-  },
-  "keywords": [
-    "angular",
-    "editor",
-    "native",
-    "wysiwyg",
-    "angular-editor",
-    "angular-wysiwyg-editor",
-    "wysiwyg-editor",
-    "rich",
-    "rich text editor"
-  ]
+    "@angular/common": ">=20 <21",
+    "@angular/core": ">=20 <21",
+    "@angular/forms": ">=20 <21",
+    "@angular/platform-browser": ">=20 <21",
+    "rxjs": "^6.5.3 || ^7.4.0",
+    "xss": "^1.0.15"
+  }
 }

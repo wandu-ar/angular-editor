@@ -1,15 +1,16 @@
-import {Component, ElementRef, EventEmitter, Inject, Input, Output, Renderer2, ViewChild} from '@angular/core';
+import {Component, ElementRef, EventEmitter, Inject, Input, Output, Renderer2, ViewChild, DOCUMENT} from '@angular/core';
 import {AngularEditorService, UploadResponse} from './angular-editor.service';
-import {HttpResponse, HttpEvent} from '@angular/common/http';
-import {DOCUMENT} from '@angular/common';
+import { HttpResponse, HttpEvent } from '@angular/common/http';
+
 import {CustomClass} from './config';
 import {SelectOption} from './ae-select/ae-select.component';
 import { Observable } from 'rxjs';
 
 @Component({
-  selector: 'angular-editor-toolbar',
-  templateUrl: './angular-editor-toolbar.component.html',
-  styleUrls: ['./angular-editor-toolbar.component.scss'],
+    selector: 'angular-editor-toolbar',
+    templateUrl: './angular-editor-toolbar.component.html',
+    styleUrls: ['./angular-editor-toolbar.component.scss'],
+    standalone: false
 })
 
 export class AngularEditorToolbarComponent {
